@@ -1,0 +1,34 @@
+---
+import "../assets/styles/global.css"
+---
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<div class="container flex justify-between items-center bg-[#E5CEA8]">
+    <div class="box"></div>
+    <div class="box"><h1>WNG</h1></div>
+    <div class="box"></div>
+</div>
+</body>
+</html>
+
+<style lang="scss">
+@use '../assets/styles/_base.scss' as *;
+
+.box {
+    display: grid;
+    place-items: center;
+    width: 100px;
+    height: 100px;
+    background-color: $blue;
+}
+
+h1{
+    color: $gold;
+}
+</style>
