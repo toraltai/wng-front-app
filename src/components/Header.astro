@@ -1,0 +1,73 @@
+---
+import "../assets/styles/global.css"
+---
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+    <header class="relative w-full">
+        <div class="flex justify-center items-center mx-auto bg-gradient-to-b from-black/30 to-transparent">
+            <nav class="mt-2">
+                <ul class="flex gap-5 text-[12px] font-[1000]">
+                    <li class="hover:scale-110 ease-in-out duration-300"><a href="">Объекты ВИК 2026</a></li>
+                    <li class="hover:scale-110 ease-in-out duration-300"><a href="">Секретариат</a></li>
+                    <li class="hover:scale-110 ease-in-out duration-300"><a href="">Медиа</a></li>
+                    <li class="hover:scale-110 ease-in-out duration-300"><a href="">Билеты</a></li>
+                    <li class="hover:scale-110 ease-in-out duration-300"><a href="">Документы</a></li>
+                    <li class="hover:scale-110 ease-in-out duration-300"><a href="">Галерея</a></li>
+                </ul>
+            </nav>
+        </div>
+
+<div class="relative flex h-16 gap-30 items-center mt-2.5 bg-[oklch(60.9%_0_0_/_0.4)]">
+    
+    <!-- LEFT -->
+    <nav class="flex-1 flex justify-end">
+        <ul class="flex gap-6 uppercase text-sm">
+            <li><a href="">О ВИК</a></li>
+            <li><a href="">Караван Единства</a></li>
+            <li><a href="">Новости</a></li>
+            <li><a href="">Программа</a></li>
+        </ul>
+    </nav>
+
+    <!-- CENTER -->
+    <div class="absolute left-1/2 -translate-x-1/2">
+        <a href="#">
+            <img class="h-17 block hover:scale-120 duration-300" src="../white-logo.svg" alt="">
+        </a>
+    </div>
+
+    <!-- RIGHT -->
+    <nav class="flex-1 flex justify-start">
+        <ul class="flex justify-end gap-6 uppercase text-sm">
+            <li><a href="">Виды спорта</a></li>
+            <li><a href="">Партнеры</a></li>
+            <li><a href="">Аккредитация</a></li>
+        </ul>
+    </nav>
+
+</div>
+
+    </header>
+</body>
+</html>
+
+<style lang="scss">
+@use '../assets/styles/_base.scss' as *;
+
+header {
+    color: white;
+}
+
+.box {
+    display: grid;
+    place-items: center;
+    width: 100px;
+    height: 100px;
+    background-color: $blue;
+}
+</style>
